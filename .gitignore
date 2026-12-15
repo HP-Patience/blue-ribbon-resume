@@ -1,0 +1,12 @@
+# Keep private copies outside the public template set.
+/private/
+~$*
+*.docx
+*.pdf
+*.html
+*.jpg
+*.png
+!/resume.docx
+!/resume.pdf
+!/resume.html
+!/assets/readme/preview.png

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blue Ribbon Resume</title>
+<!-- Toolbar icons: Lucide. ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9eef3;color:#151d2a;font:14px 'Microsoft YaHei','PingFang SC',sans-serif}
+.resume-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;background:white;padding:12px max(16px,calc((100% - 210mm)/2));border-bottom:1px solid #cad5e2;z-index:1}
+.toolbar-title{font:700 18px Calibri,sans-serif;margin-right:auto;color:#354964}
+button{border:1px solid #b6c6dd;background:white;color:#354964;cursor:pointer;border-radius:5px;padding:8px 12px;font:inherit}
+button:hover{background:#e9eff8}button[data-action=pdf]{background:#395a94;color:white;border-color:#395a94}
+button[data-action=pdf]:hover{background:#253e69}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid #2458b8;outline-offset:2px}
+.sheet:focus{outline:1px solid #b6c6dd}
+</style>
+<style>@page{size:A4;margin:12mm 14mm 10mm} .sheet{font:10.1pt/1.49 Calibri,"Microsoft YaHei",sans-serif;color:#151515;padding:12mm 14mm 10mm;print-color-adjust:exact} .sheet .header-grid{display:grid;grid-template-columns:1fr 25mm;gap:4mm;line-height:1.55;white-space:pre-wrap;margin:0 0 6px;border:0;padding:0} .intro{font-size:13pt;color:#2458b8;font-weight:bold}.intro strong{color:#151d2a;font-size:23pt;margin-right:16px}.profile-photo-slot{height:31mm;width:25mm}.sheet a{font-weight:bold;color:#305694;text-decoration:none}.sheet h2{color:#2458b8;border-bottom:1px solid;margin:8px 0 5px;font:700 12.5pt/1.45 "Microsoft YaHei"}.entry{display:grid;grid-template-columns:43.8mm 1fr auto;background:#f2f3f5;margin:5px 0 2px;padding:2px 6px;font-weight:bold;font-size:10.8pt;color:#151d2a}.note{padding-left:17px;position:relative;margin-top:1.2px}.note:before{content:"•";color:#365893;position:absolute;left:3px;font-weight:bold}@media print{.sheet{width:auto;padding:0;margin:0}} .sheet .note{position:static;text-indent:-14px}.sheet .note:before{position:static;display:inline-block;width:14px;text-indent:0} .sheet h2{margin:6px 0 3px;line-height:1.34}.sheet .entry{margin:4px 0 2px;padding:1px 6px;line-height:1.4}.sheet .note{font-size:10pt;line-height:1.30;margin-top:1px;text-wrap:pretty} .sheet .note{line-height:14.1pt;margin-top:.6pt;text-align:left;letter-spacing:0;word-spacing:normal} .sheet .note .english{font:11pt/1 Calibri,sans-serif}.sheet .entry .english{font:700 12pt/1 Calibri,sans-serif} .header-grid .cohort{font-size:11pt;font-weight:700;color:#151d2a}.header-grid .contact{font-size:11pt}.header-grid a{font-size:10.5pt;color:#2458b8}
+.sheet h2{color:#fff;line-height:20pt;border:0;margin:5pt 0 2.5pt;padding:0;position:relative;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheet h2:after{content:"";position:absolute;left:0;bottom:0;right:0;border-bottom:.65pt solid #395a94}
+.sheet h2>span{display:inline-block;padding:0 22.5pt 0 10pt;background:#395a94;clip-path:polygon(0 0,calc(100% - 13.5pt) 0,100% 100%,0 100%);vertical-align:top}
+.sheet .entry>span:last-child{color:#354964}
+.sheet h2>span{padding-left:23pt;position:relative}.sheet h2>span>svg{position:absolute;left:5pt;transform:translateX(-.36pt);top:3.25pt;width:14pt;height:14pt;overflow:visible}
+.sheet{width:210mm;min-height:297mm;margin:auto;background:white;box-shadow:0 4px 22px #17234514}
+.sheet .site{color:#395a94;font-weight:bold;font-size:10.5pt}
+.profile-photo-slot img{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.sheet .entry{gap:0;align-items:baseline}.sheet .entry>span:last-child{text-align:right}
+.resume-toolbar{position:sticky;top:0;justify-content:center;letter-spacing:0;box-shadow:none}
+.toolbar-title{letter-spacing:0}.resume-toolbar button{display:inline-flex;align-items:center;gap:5px}
+.resume-toolbar button svg{width:16px;height:16px;flex:none}
+body{padding:0 0 32px!important}.sheet{margin:18px auto;overflow-wrap:anywhere}
+@media screen and (max-width:850px){.sheet{width:100%;margin:0;padding:20px 15px;min-height:0}.sheet .entry{grid-template-columns:1fr auto;gap:0 10px}.entry span:nth-child(2){grid-column:1/-1;grid-row:1}.sheet .header-grid{grid-template-columns:minmax(0,1fr) 70px}.profile-photo-slot{width:70px;height:87px}.intro strong{display:block}.resume-toolbar{position:static;gap:5px;padding:8px}.toolbar-title{display:none}.resume-toolbar button{padding:6px 8px}}
+@media print{html,body{background:white!important;padding:0!important;margin:0!important}.sheet{width:auto;min-height:0;box-shadow:none;margin:0;padding:0;outline:none!important}.resume-toolbar{display:none!important}}
+</style>
+</head>
+<body>
+<nav class="resume-toolbar" aria-label="简历工具">
+  <span class="toolbar-title">Blue Ribbon Resume</span>
+  <button type="button" data-action="photo" title="换照片"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5h6"/><path d="M19 2v6"/><path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/><circle cx="9" cy="9" r="2"/></svg>换照片</button>
+  <button type="button" data-action="save" title="保存 HTML"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>保存 HTML</button>
+  <button type="button" data-action="pdf" title="导出 PDF"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>导出 PDF</button>
+  <input type="file" accept="image/png,image/jpeg,image/webp" data-photo-input hidden>
+</nav>
+<main class="sheet" contenteditable="true">
+<header class="header-grid"><div><div class="intro"><strong>林小满</strong>后端开发工程师</div><div class="cohort">2027 届本科应届生</div><div class="contact">138 **** 0000　　lin@example.com　　杭州</div><div class="site">作品集：example.com/portfolio</div></div><div class="profile-photo-slot has-photo" contenteditable="false" role="button" tabindex="0" aria-label="替换照片"><img alt="照片" src="data:image/png;base64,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"></div></header>
+<h2><span><svg aria-hidden="true" contenteditable="false" viewbox="0 0 24 24" fill="none" stroke="white" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M1 9 L12 4 L23 9 L12 14 Z M5 11 L5 17 C9 20.8 15 20.8 19 17 L19 11 M23 9 L23 16"></path></svg>教育背景与专业技能</span></h2>
+<div class="entry"><span>2023.09 – 2027.06</span><span>示例大学　计算机科学与技术</span><span>本科</span></div>
+<div class="note"><strong>主修课程：</strong>数据结构、计算机网络、数据库系统、操作系统、软件工程、概率论与数理统计。</div>
+<div class="note"><strong>专业技能：</strong>使用 Python 和 SQL 处理业务数据，熟悉 Linux、PostgreSQL、Docker 和 Git。</div>
+<div class="note"><strong>英语水平：</strong>大学英语六级（CET-6），能够阅读英文技术文档并整理使用示例。</div>
+<h2><span><svg aria-hidden="true" contenteditable="false" viewbox="0 0 24 24" fill="none" stroke="white" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3 L20 3 C22 3 23 4 23 6 L23 18 C23 20 22 21 20 21 L4 21 C2 21 1 20 1 18 L1 6 C1 4 2 3 4 3 Z M1 7.5 L23 7.5 M8 11.5 L5 14 L8 16.5 M16 11.5 L19 14 L16 16.5 M13 10.8 L11 17.2"></path></svg>项目经历</span></h2>
+<div class="entry"><span>2026.03 – 2026.06</span><span>校园自习室预约系统</span><span>后端开发</span></div>
+<div class="note"><strong>预约冲突：</strong>为座位和时段设置联合唯一约束，避免两名同学同时预约到同一个座位。</div>
+<div class="note"><strong>重复提交：</strong>为每次预约生成请求编号，网络超时后再次提交时返回原订单，不重复占用座位。</div>
+<div class="note"><strong>并发验证：</strong>用两个客户端同时预约同一座位，核对返回结果与数据库记录，确认只有一笔预约成功。</div>
+<div class="entry"><span>2025.10 – 2026.02</span><span>图书借阅数据看板</span><span>个人开发</span></div>
+<div class="note"><strong>数据整理：</strong>用 Python 合并每月借阅记录，统一时间格式，将缺失归还日期的记录单独列出。</div>
+<div class="note"><strong>指标定义：</strong>按读者和图书编号区分首次借阅与续借，避免把续借次数计入新增读者数。</div>
+<div class="note"><strong>结果核对：</strong>按院系和月份筛选借阅趋势，点击异常数据点可查看对应的明细与统计口径。</div>
+<div class="entry"><span>2025.04 – 2025.06</span><span>课程作业归档工具</span><span>独立开发</span></div>
+<div class="note"><strong>文件归档：</strong>按课程和提交日期整理作业，遇到同名文件时保留两个版本，并记录各自的来源。</div>
+<div class="note"><strong>操作预览：</strong>执行前列出目标路径和文件重名情况，确认后才写入磁盘，支持按清单恢复原目录。</div>
+<h2><span><svg aria-hidden="true" contenteditable="false" viewbox="0 0 24 24" fill="none" stroke="white" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5 L20 6.5 C22 6.5 23 7.5 23 9.5 L23 18 C23 20 22 21 20 21 L4 21 C2 21 1 20 1 18 L1 9.5 C1 7.5 2 6.5 4 6.5 Z M8 6.5 L8 4 C8 3 8.7 2.5 9.5 2.5 L14.5 2.5 C15.4 2.5 16 3 16 4 L16 6.5 M1 11.5 C7 14.6 17 14.6 23 11.5 M12 12.5 L12 15.6"></path></svg>实习与科研</span></h2>
+<div class="entry"><span>2026.07 – 2026.09</span><span>示例科技有限公司　数据平台组</span><span>开发实习生</span></div>
+<div class="note">维护日报生成任务，发现节假日无订单时统计结果为空，补齐日期表并将当天订单量标为零。</div>
+<div class="note">为数据导入流程增加列名和日期检查，遇到异常时返回行号与原始值，方便业务人员核对。</div>
+<div class="entry"><span>2025.09 – 2025.12</span><span>校园通勤时间研究</span><span>课题组成员</span></div>
+<div class="note">设计匿名出行问卷，记录出发时段、交通方式和通勤时长，剔除重复提交并保留清洗记录。</div>
+<div class="note">按教学周划分训练集与测试集，比较移动平均和线性回归在早晚高峰的预测误差。</div>
+<div class="note">分析雨天误差偏大的原因，在报告中区分天气影响和样本不足，并注明结论适用的时间范围。</div>
+<div class="entry"><span>2025.03 – 2025.06</span><span>开放数据实验室</span><span>学生助理</span></div>
+<div class="note"><strong>数据字典：</strong>梳理每张表的字段类型、来源和更新频率，为容易混淆的统计口径补充计算示例。</div>
+<div class="note"><strong>复现实验：</strong>在干净环境中按说明重跑分析脚本，记录缺少的依赖与输入文件，并更新操作手册。</div>
+<h2><span><svg aria-hidden="true" contenteditable="false" viewbox="0 0 24 24" fill="none" stroke="white" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 2.5 L18.5 2.5 L18.5 8.5 C18.5 12.4 15.7 15.8 12 15.8 C8.3 15.8 5.5 12.4 5.5 8.5 Z M5.5 5 L1 5 C1 10 3.2 12 6.5 12 M18.5 5 L23 5 C23 10 20.8 12 17.5 12 M12 15.8 L12 21.5 M6.5 21.5 L17.5 21.5"></path></svg>竞赛与技术写作</span></h2>
+<div class="entry"><span>2026.05</span><span>校级软件设计大赛</span><span>团队负责人</span></div>
+<div class="note">带领三人小组完成自习室预约原型，负责接口设计与演示，现场展示两人同时选座时的处理过程。</div>
+<div class="entry"><span>2025.09</span><span>校级数学建模竞赛</span><span>数据分析</span></div>
+<div class="note">根据共享单车借还记录估算各站点的早高峰缺口，以车辆不足的时段数比较不同调度方案。</div>
+<div class="note">将工作日和周末分开统计，说明极端天气与大型活动可能给需求预测带来的偏差。</div>
+<div class="entry"><span>2024.10 – 至今</span><span>校园技术社团</span><span>技术编辑</span></div>
+<div class="note">围绕数据库约束、任务调度和日志排查撰写实操笔记，每篇附上可运行的示例与预期结果。</div>
+<div class="note">组织同学按文档独立搭建开发环境，记录首次运行时遇到的问题，并据此调整教程顺序。</div>
+<div class="note">整理新成员常见问题，维护课程示例目录，按学期标记适用版本和最后一次验证日期。</div>
+</main>
+<script>
+const picker = document.querySelector('[data-photo-input]');
+const photo = document.querySelector('.profile-photo-slot');
+const choosePhoto = () => picker.click();
+document.querySelector('[data-action=photo]').onclick = choosePhoto;
+photo.onclick = choosePhoto;
+photo.onkeydown = event => {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    choosePhoto();
+  }
+};
+picker.onchange = async () => {
+  const file = picker.files[0];
+  if (!file) return;
+  picker.value = '';
+  try {
+    const image = await createImageBitmap(file);
+    const canvas = document.createElement('canvas');
+    canvas.width = 500;
+    canvas.height = 620;
+    const scale = Math.max(500 / image.width, 620 / image.height);
+    const w = image.width * scale, h = image.height * scale;
+    canvas.getContext('2d').drawImage(image, (500 - w)/2, (620 - h)/2, w, h);
+    image.close();
+    photo.querySelector('img').src = canvas.toDataURL('image/png');
+  } catch { alert('无法读取图片，请换用 PNG 或 JPG 文件。'); }
+};
+document.querySelector('main').addEventListener('paste', event => {
+  event.preventDefault();
+  document.execCommand('insertText', false, event.clipboardData.getData('text/plain'));
+});
+document.querySelector('[data-action=save]').onclick = () => {
+  const file = new Blob(['<!doctype html>\n', document.documentElement.outerHTML], {type:'text/html;charset=utf-8'});
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(file);
+  link.download = 'my-resume.html';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+};
+document.querySelector('[data-action=pdf]').onclick = () => window.print();
+</script>
+</body>
+</html>
