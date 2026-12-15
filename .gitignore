@@ -1,4 +1,4 @@
-# Keep private copies outside the public template set.
+# Only publish the reviewed PDF and its preview.
 /private/
 ~$*
 *.docx
@@ -6,7 +6,5 @@
 *.html
 *.jpg
 *.png
-!/resume.docx
 !/resume.pdf
-!/resume.html
 !/assets/readme/preview.png
