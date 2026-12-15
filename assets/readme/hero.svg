@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-labelledby="title desc">
+  <title id="title">陈荣伟 · 网络安全工程师求职简历</title>
+  <desc id="desc">2026 年项目时间轴：Electron 客户端分析，3 至 4 月；Bingo 权限管理，4 至 11 月；ContextVocab 部署运维，6 至 11 月。</desc>
+  <rect width="1200" height="328" fill="#f3f6fa"/>
+  <path fill="#395a94" d="M0 0H414L526 328H0Z"/>
+  <path fill="#162b46" d="M0 0H404L516 328H0Z"/>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <g fill="#fff">
+      <text x="54" y="131" font-size="86" font-weight="700">陈荣伟</text>
+      <text x="58" y="207" font-size="44" font-weight="600">网络安全工程师</text>
+      <text x="60" y="271" font-size="30" fill="#c3d7f6">2027 届本科生</text>
+    </g>
+    <g fill="#162b46" font-size="32" font-weight="600">
+      <text x="544" y="73">2026 年</text>
+      <text x="544" y="146">Electron</text>
+      <text x="544" y="208">Bingo</text>
+      <text x="544" y="270">ContextVocab</text>
+    </g>
+    <g font-size="24" text-anchor="middle" fill="#395a94">
+      <text x="806" y="73">3 月</text>
+      <text x="926" y="73">6 月</text>
+      <text x="1046" y="73">9 月</text>
+      <text x="1126" y="73">11 月</text>
+    </g>
+    <path d="M544 96H1146" stroke="#395a94" stroke-width="2"/>
+    <path d="M786 96V284M826 96V284M866 96V284M906 96V284M946 96V284M986 96V284M1026 96V284M1066 96V284M1106 96V284M1146 96V284" stroke="#395a94" stroke-opacity=".2" stroke-width="1.5"/>
+    <g fill="#395a94">
+      <path d="M786 122H856L866 148H786Z"/>
+      <path d="M826 184H1136L1146 210H826Z"/>
+      <path d="M906 246H1136L1146 272H906Z" fill="#087669"/>
+    </g>
+  </g>
+</svg>
