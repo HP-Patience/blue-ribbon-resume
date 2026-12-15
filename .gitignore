@@ -1,4 +1,4 @@
-# Only publish the reviewed PDF and its preview.
+# Keep drafts out of this private archive.
 /private/
 ~$*
 *.docx
@@ -7,4 +7,11 @@
 *.jpg
 *.png
 !/resume.pdf
+!/resume.docx
+!/resume.html
 !/assets/readme/preview.png
+!/templates/resume.*
+!/templates/assets/readme/preview.png
+!/archive/standard/resume.*
+!/archive/portfolio/resume.*
+!/archive/design/colors.png

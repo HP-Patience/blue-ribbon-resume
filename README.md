@@ -17,3 +17,18 @@
 <p align="center">
   <a href="./resume.pdf"><strong>查看个人简历 PDF</strong></a> · <a href="./assets/readme/preview.png">查看高清原图</a> · <a href="https://github.com/HP-Patience">GitHub 主页</a>
 </p>
+
+## 简历文件
+
+根目录是最新的右栏深蓝版：[投递 PDF](./resume.pdf) · [Word 底稿](./resume.docx) · [HTML 编辑版](./resume.html)。Word 与 HTML 各自独立，修改后需分别同步。
+
+| 目录 | 内容 |
+| --- | --- |
+| [制作模板](./templates/) | 虚构示例的 Word、HTML、PDF 和配图，仅供排版参考 |
+| [网安综合版旧稿](./archive/standard/) | 原配色的 Word、HTML、PDF 和预览图 |
+| [个人作品版旧稿](./archive/portfolio/) | Word 和 PDF |
+| [配色对比](./archive/design/colors.png) | 右栏文字配色方案 |
+
+在安装了 Microsoft Word 和 Poppler（`pdftoppm.exe` 已加入 PATH）的 Windows 上，从仓库根目录运行 `./export.ps1`，可用 Word 底稿重新生成 `resume.pdf` 和首页预览图。若文档超过一页，脚本会停止导出。
+
+**隐私提醒：** 本仓库的个人简历及历史版本含联系方式和照片，请保持私密。对外分享时单独发送选定的简历文件。
